@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samson Phones Venture | Premium Phone Accessories Nigeria</title>
+    <link rel="icon" type="image/png" href="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        ⚡ Swift Delivery Across Nigeria | Free Delivery on Orders Over ₦30,000!
+    </div>
+
+    <header class="header">
+        <div class="header-container">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <a href="#" class="logo">
+                <img src="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png" alt="Samson Phones Venture Logo" class="brand-logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#products" class="nav-link">Shop Accessories</a></li>
+                    <li><a href="#contact" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-icon-btn" id="cartToggleBtn" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-counter" id="cartCounter">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Upgrade Your Tech Lifestyle With <span>Premium</span> Gear</h1>
+                    <p>Discover long-lasting chargers, high-grade screen protections, premium audio, and shockproof cases crafted for your smartphones.</p>
+                    <a href="#products" class="btn">Explore Shop <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1608156639585-b3a032ef9689?auto=format&fit=crop&w=800&q=80" alt="Premium Phone Accessories Banner">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Browse Categories</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" onclick="filterCategory('Cases')">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h3>Phone Cases</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Earbuds')">
+                    <i class="fa-solid fa-ear-buds"></i>
+                    <h3>Earbuds</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Glass')">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Screen Glass</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Powerbanks')">
+                    <i class="fa-solid fa-battery-three-quarters"></i>
+                    <h3>Powerbanks</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Airpieces')">
+                    <i class="fa-solid fa-headphones"></i>
+                    <h3>Airpieces</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Chargers')">
+                    <i class="fa-solid fa-plug"></i>
+                    <h3>Chargers</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Cords')">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h3>Cords/Cables</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding products-section" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Best Sellers</h2>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                </div>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button class="cart-close-btn" id="cartCloseBtn">&times;</button>
+        </div>
+        
+        <div class="cart-items-container" id="cartItemsContainer">
+            </div>
+
+        <div class="cart-footer">
+            <div class="cart-totals">
+                <span>Subtotal:</span>
+                <span id="cartSubtotal">₦0</span>
+            </div>
+            <div class="delivery-note">
+                <i class="fa-solid fa-truck"></i> Orders are shared securely to WhatsApp for address allocation.
+            </div>
+            <button class="btn-whatsapp-checkout" id="whatsappCheckoutBtn">
+                <i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <img src="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png" alt="Samson Phones Venture Logo" class="brand-logo-img" style="margin-bottom: 15px;">
+                    <p>Samson Phones Venture is Nigeria's reliable hub for superior, verified phone accessories. We offer durability, high functionality, and swift nationwide supply lines.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products" onclick="filterCategory('Cases')">Protective Cases</a></li>
+                        <li><a href="#products" onclick="filterCategory('Chargers')">Fast Chargers</a></li>
+                        <li><a href="#products" onclick="filterCategory('Powerbanks')">Heavy Duty Powerbanks</a></li>
+                        <li><a href="#products" onclick="filterCategory('Earbuds')">Wireless Audio</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Information</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>07072847041</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>samsonphonesventure@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span> Lagos / Nationwide Delivery, Nigeria</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Samson Phones Venture. All Rights Reserved. Designed By Excellion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
