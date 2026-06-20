@@ -12,7 +12,7 @@ const products = [
         price: 2450000,
         category: "Phones",
         badge: "New Release",
-        image: "https://img.sanishtech.com/u/d4b283678827b9d47a24f326e52600c2.jpeg"
+        image: "https://img.sanishtech.com/u/1ce9cfb5fb126b6e5783fee93c731b34.jpeg"
     },
     {
         id: 2,
