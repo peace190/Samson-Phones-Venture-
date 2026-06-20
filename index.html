@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samson Phones Venture | Premium Phone Accessories Nigeria</title>
-    <link rel="icon" type="image/png" href="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png">
+    <title>Samson Phones Venture | Premium Phones & Accessories Nigeria</title>
+    <link rel="icon" type="image/png" href="https://img.sanishtech.com/u/466d08c64859ed4aac49670a4cafffc0.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -24,14 +24,14 @@
             </button>
             
             <a href="#" class="logo">
-                <img src="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png" alt="Samson Phones Venture Logo" class="brand-logo-img">
+                <img src="https://img.sanishtech.com/u/466d08c64859ed4aac49670a4cafffc0.png" alt="Samson Phones Venture Logo" class="brand-logo-img">
             </a>
 
             <nav class="nav-menu" id="navMenu">
                 <ul>
                     <li><a href="#" class="nav-link">Home</a></li>
                     <li><a href="#categories" class="nav-link">Categories</a></li>
-                    <li><a href="#products" class="nav-link">Shop Accessories</a></li>
+                    <li><a href="#products" class="nav-link">Shop Dynamic Catalog</a></li>
                     <li><a href="#contact" class="nav-link">Contact Us</a></li>
                 </ul>
             </nav>
@@ -50,7 +50,7 @@
             <div class="hero-grid">
                 <div class="hero-content">
                     <h1>Upgrade Your Tech Lifestyle With <span>Premium</span> Gear</h1>
-                    <p>Discover long-lasting chargers, high-grade screen protections, premium audio, and shockproof cases crafted for your smartphones.</p>
+                    <p>Discover high-end smartphones alongside long-lasting chargers, high-grade screen protections, premium audio, and shockproof cases.</p>
                     <a href="#products" class="btn">Explore Shop <i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i></a>
                 </div>
                 <div class="hero-image">
@@ -66,6 +66,14 @@
                 <h2>Browse Categories</h2>
             </div>
             <div class="categories-grid">
+                <div class="category-card" onclick="filterCategory('All')" style="border: 1px dashed var(--accent);">
+                    <i class="fa-solid fa-border-all" style="color: var(--accent);"></i>
+                    <h3>All Products</h3>
+                </div>
+                <div class="category-card" onclick="filterCategory('Phones')">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h3>Smartphones</h3>
+                </div>
                 <div class="category-card" onclick="filterCategory('Cases')">
                     <i class="fa-solid fa-mobile-screen-button"></i>
                     <h3>Phone Cases</h3>
@@ -103,8 +111,7 @@
             <div class="section-title">
                 <h2>Our Best Sellers</h2>
             </div>
-            <div class="products-grid" id="productsGrid">
-                </div>
+            <div class="products-grid" id="productsGrid"></div>
         </div>
     </section>
 
@@ -115,8 +122,7 @@
             <button class="cart-close-btn" id="cartCloseBtn">&times;</button>
         </div>
         
-        <div class="cart-items-container" id="cartItemsContainer">
-            </div>
+        <div class="cart-items-container" id="cartItemsContainer"></div>
 
         <div class="cart-footer">
             <div class="cart-totals">
@@ -136,8 +142,8 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-logo">
-                    <img src="https://img.sanishtech.com/u/858fee789334dce2f4a53c224629e2e8.png" alt="Samson Phones Venture Logo" class="brand-logo-img" style="margin-bottom: 15px;">
-                    <p>Samson Phones Venture is Nigeria's reliable hub for superior, verified phone accessories. We offer durability, high functionality, and swift nationwide supply lines.</p>
+                    <img src="https://img.sanishtech.com/u/466d08c64859ed4aac49670a4cafffc0.png" alt="Samson Phones Venture Logo" class="brand-logo-img" style="margin-bottom: 15px;">
+                    <p>Samson Phones Venture is Nigeria's reliable hub for superior, verified smartphones and durable mobile accessories. We offer swift nationwide supply lines.</p>
                     <div class="social-icons">
                         <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                         <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
@@ -147,10 +153,10 @@
                 <div>
                     <h4 class="footer-title">Quick Shop</h4>
                     <ul class="footer-links">
+                        <li><a href="#products" onclick="filterCategory('Phones')">Flagship Smartphones</a></li>
                         <li><a href="#products" onclick="filterCategory('Cases')">Protective Cases</a></li>
                         <li><a href="#products" onclick="filterCategory('Chargers')">Fast Chargers</a></li>
-                        <li><a href="#products" onclick="filterCategory('Powerbanks')">Heavy Duty Powerbanks</a></li>
-                        <li><a href="#products" onclick="filterCategory('Earbuds')">Wireless Audio</a></li>
+                        <li><a href="#products" onclick="filterCategory('Glass')">Screen Guides & Glass</a></li>
                     </ul>
                 </div>
                 <div>
